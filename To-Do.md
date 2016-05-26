@@ -1,0 +1,1 @@
+Auf der Seite "Über die ZaPF" die letzte ZaPF von Frankfurt durch Konstanz ersetzen (49 Hochschulen anwesend)
